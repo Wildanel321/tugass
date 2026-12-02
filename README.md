@@ -20,3 +20,11 @@ Website ini dibuat sebagai media untuk memperkenalkan diri serta menampilkan inf
 
 - `index.html` — Struktur utama halaman web portofolio.
 - `style.css` — Styling eksternal untuk tampilan dan tata letak halaman.
+
+## Lisensi
+
+Proyek ini menyediakan 3 pilihan file lisensi open-source:
+
+- [MIT License](LICENSE-MIT.txt)
+- [Apache License 2.0](LICENSE-APACHE-2.0.txt)
+- [GNU General Public License v3.0 (GPL-3.0)](LICENSE-GPL-3.0.txt)
